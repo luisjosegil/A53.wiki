@@ -1,0 +1,9 @@
+/etc/network/interfaces
+
+# interfaces(5) file used by ifup(8) and ifdown(8)
+# Include files from /etc/network/interfaces.d:
+# source-directory /etc/network/interfaces.d
+auto wlan0
+iface wlan0 inet dhcp
+wpa-ssid MINER_AP 
+wpa-psk xxxx.yyyy
