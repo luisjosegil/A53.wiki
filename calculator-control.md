@@ -7,5 +7,6 @@ At the EOF, add:
 
 ## Add calc to power-up
 > vi /etc/rc.local
+
 add line:
 >su ljcd -c '/bin/bash ~/LABO/A53/control.sh > /tmp/log.control &'
