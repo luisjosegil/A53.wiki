@@ -10,4 +10,4 @@ At the EOF, add:
 
 add line:
 >su ljcd -c '/bin/bash ~/LABO/A53/control.sh > /tmp/log.control &'
->su ljcd -c '/bin/bash ~/LABO/BASH/reverse_ssh.sh> /tmp/log.reverse_ssh'
+>su ljcd -c '/bin/bash ~/LABO/BASH/reverse_ssh.sh> /tmp/log.reverse_ssh &'
