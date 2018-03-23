@@ -23,6 +23,7 @@ mount -o loop,offset=73400320 ubuntu.iso /media/iso
 
 # Ram disk
 sudo mkdir /media/ramdisk
+
 sudo chmod 777 /media/ramdisk/
 
 /etc/fstab
@@ -30,8 +31,10 @@ tmpfs /media/ramdisk tmpfs defaults,noatime,nosuid,nodev,noexec,mode=1777,size=6
 
 # rc.local commands
 su ljcd -c '/usr/bin/unzip /home/ljcd/LABO/a53.zip -d /media/ramdisk'
+
 su ljcd -c '/bin/bash /media/ramdisk/A53/control.sh > /media/ramdisk/log.control &'
-su ljcd -c '/bin/bash ~/LABO/BASH/reverse_ssh.sh> /tmp/log.reverse_ssh &'
+
+su ljcd -c '/bin/bash ~/LABO/BASH/reverse_ssh.sh> /media/ramdisk/log.reverse_ssh &'
 exit 0
 
 
