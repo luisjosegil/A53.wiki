@@ -21,5 +21,16 @@ mount -o loop,offset=73400320 ubuntu.iso /media/iso
 
 >gparted
 
+# Ram disk
+/etc/fstab
+tmpfs /media/ramdisk tmpfs defaults,noatime,nosuid,nodev,noexec,mode=1777,size=64M 0 0
+
+# rc.local commands
+su ljcd -c '/usr/bin/unzip /home/ljcd/LABO/a53.zip -d /media/ramdisk'
+su ljcd -c '/bin/bash /media/ramdisk/A53/control.sh > /media/ramdisk/log.control &'
+su ljcd -c '/bin/bash ~/LABO/BASH/reverse_ssh.sh> /tmp/log.reverse_ssh &'
+exit 0
+
+
 
 
