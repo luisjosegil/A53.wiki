@@ -26,7 +26,8 @@ sudo mkdir /media/ramdisk
 
 sudo chmod 777 /media/ramdisk/
 
-/etc/fstab
+vi /etc/fstab
+
 tmpfs /media/ramdisk tmpfs defaults,noatime,nosuid,nodev,noexec,mode=1777,size=64M 0 0
 
 # rc.local commands
