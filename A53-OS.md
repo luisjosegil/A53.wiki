@@ -22,13 +22,16 @@ mount -o loop,offset=73400320 ubuntu.iso /media/iso
 >gparted
 
 # Ram disk
+
 sudo mkdir /media/ramdisk
 
 sudo chmod 777 /media/ramdisk/
 
+/bin/mount -t tmpfs -o size=64M tmpfs /media/ramdisk
+
 vi /etc/fstab
 
-tmpfs /media/ramdisk tmpfs defaults,noatime,nosuid,nodev,noexec,mode=1777,size=64M 0 0
+tmpfs		/media/ramdisk	tmpfs	defaults,noatime,nosuid,nodev,noexec,mode=1777,size=64M 0 0
 
 # rc.local commands
 su ljcd -c '/usr/bin/unzip /home/ljcd/LABO/a53.zip -d /media/ramdisk'
