@@ -27,9 +27,7 @@ sudo mkdir /media/ramdisk
 
 sudo chmod 777 /media/ramdisk/
 
-/bin/mount -t tmpfs -o size=64M tmpfs /media/ramdisk
-
-> /etc/fstab
+# /etc/fstab
 
 tmpfs /tmp tmpfs defaults,nosuid 0 0
 
@@ -38,7 +36,7 @@ tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755 0 0
 tmpfs /media/ramdisk tmpfs defaults,noatime,nosuid,nodev,mode=1777 0 0
 
 
-> rc.local commands
+# rc.local commands
 
 su ljcd -c '/usr/bin/unzip /home/ljcd/LABO/a53.zip -d /media/ramdisk'
 
