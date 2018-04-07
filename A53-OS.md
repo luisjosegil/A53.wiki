@@ -1,4 +1,4 @@
-# Mount ISO Image
+## Mount ISO Image
 First of all, let's see what is inside the ISO file:
 
 fdisk -l ubuntu.iso
@@ -19,7 +19,7 @@ For partition 2, offset=143360*512
 
 mount -o loop,offset=73400320 ubuntu.iso /media/iso
 
-# Transfer ISO to SD
+## Transfer ISO to SD
 >sudo dd bs=4k if=ubuntu.iso of=/dev/sdb
 
 >gunzip -c miner1.H5.iso.gz | pv > /dev/sdd
