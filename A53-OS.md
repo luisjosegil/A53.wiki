@@ -32,25 +32,8 @@ sudo mkdir /media/ramdisk
 
 sudo chmod 777 /media/ramdisk/
 
-# /etc/fstab
 
-tmpfs /tmp tmpfs defaults,nosuid 0 0
-
-tmpfs /var/log tmpfs defaults,noatime,nosuid,mode=0755 0 0
-
-tmpfs /media/ramdisk tmpfs defaults,noatime,nosuid,nodev,mode=1777 0 0
-
-
-# rc.local commands
-
-su ljcd -c '/usr/bin/unzip /home/ljcd/LABO/a53.zip -d /media/ramdisk'
-
-su ljcd -c '/bin/bash /media/ramdisk/A53/control.sh > /tmp/log.control &'
-
-su ljcd -c '/bin/bash ~/LABO/BASH/reverse_ssh.sh> /dev/null 2>&1 &'
-
-exit 0
-
+Modify rc.local and fstab as described in this wiki
 
 
 
