@@ -26,7 +26,7 @@ mount -o loop,offset=73400320 ubuntu.iso /media/iso
 
 >gparted
 
-# Ram disk
+## temp files to RAM
 
 sudo mkdir /media/ramdisk
 
