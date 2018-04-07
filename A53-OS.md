@@ -33,7 +33,7 @@ sudo mkdir /media/ramdisk
 sudo chmod 777 /media/ramdisk/
 
 
-Modify rc.local and fstab as described in this wiki
+## Modify rc.local and fstab as described in this wiki
 
 
 
