@@ -21,8 +21,10 @@ mount -o loop,offset=73400320 ubuntu.iso /media/iso
 
 ## Transfer ISO to SD
 >sudo dd bs=4k if=ubuntu.iso of=/dev/sdb
-
->gunzip -c miner1.H5.iso.gz | pv > /dev/sdd
+or 
+# xzcat Armbian_20.08.1_Orangepizeroplus_focal_current_5.8.5.img.xz | pv > /dev/scd
+or
+gunzip -c miner1.H5.iso.gz | pv > /dev/sdd
 
 >gparted
 
